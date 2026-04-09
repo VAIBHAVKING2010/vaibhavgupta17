@@ -1,0 +1,145 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #f4f7fb;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* PAGE TITLE */
+.page-title {
+  text-align: center;
+  margin: 20px 0;
+  color: #0f172a;
+  letter-spacing: 2px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 40px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* BUTTON */
+header a {
+  background: #3b82f6;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header a:hover {
+  background: #2563eb;
+}
+
+/* MAIN */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* SECTION CARDS */
+section {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+
+/* HEADINGS */
+h2 {
+  color: #0f172a;
+  margin-bottom: 10px;
+  border-left: 4px solid #3b82f6;
+  padding-left: 8px;
+}
+
+/* LISTS */
+ul, ol {
+  margin-left: 20px;
+}
+
+li {
+  margin: 6px 0;
+}
+
+/* PROFILE CARD */
+.profile-card {
+  text-align: center;
+}
+
+.profile-card h2 {
+  border: none;
+  padding: 0;
+}
+
+.profile-card p {
+  color: #64748b;
+  margin-top: 5px;
+}
+
+/* SKILLS TAGS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills li {
+  list-style: none;
+  background: #e0edff;
+  color: #1e3a8a;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #ffffff;
+  color: #1e293b;
+  padding: 15px;
+  border-top: 2px solid #e2e8f0;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  main {
+    padding: 10px;
+  }
+}
